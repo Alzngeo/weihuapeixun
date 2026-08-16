@@ -1,0 +1,45 @@
+﻿[
+  {
+    "name": "LogManagerName",
+    "value": "MyLog4Net"
+  },
+  {
+    "name": "ServerLogAddress",
+    "value": "139.224.26.50:34566"
+  },
+  {
+    "name": "SoftName",
+    "value": "exam.checmistry"
+  },
+  {
+    "name": "ServerAddress",
+    "value": "http://139.224.26.50:8074/api/cq/"
+  },
+  {
+    "name": "LevelMeterVersion",
+    "value": "V1" //V1新液位计，V0旧液位计
+  },
+  //是否用3d考试
+    {
+        "name": "Use3D",
+        "value": false
+    },
+    //是否用3d考试特定单元
+    {
+        "name": "Use3D2",
+        "value": false
+    },
+  //u3d文件名称，放在根目录下，格式：文件夹名称\3d文件名称，例如：unit\3d.exe
+  {
+    "name": "u3dFile",
+    "value": "/WH3D/General.exe"
+  },
+  {
+    "name": "WHVersion",
+    "value": "V1.0" //V1.5：1.5新版本，V1.默认1.0版本
+  },
+  {
+    "name": "specialTime", //特定单元时间，
+    "value": "15"  //单位 （分钟）
+  }
+]

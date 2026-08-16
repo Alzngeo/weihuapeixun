@@ -1,0 +1,1723 @@
+﻿[
+  {
+    "flow": "通用部分",
+    "alias": "",
+    "isShow": false,
+    "ClassName": "Null",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": [
+          {
+            "Key": "k31离心泵出料流量控制阀阀卡",
+            "Value": "k31LXB1"
+          },
+          {
+            "Key": "k31离心泵入口管线堵",
+            "Value": "k31LXB2"
+          },
+          {
+            "Key": "k31离心泵停电事故",
+            "Value": "k31LXB3"
+          },
+          {
+            "Key": "k31离心泵原料泵抽空",
+            "Value": "k31LXB4"
+          },
+          {
+            "Key": "k31离心泵原料泵坏",
+            "Value": "k31LXB5"
+          }
+        ]
+      },
+      {
+        "display": "换热器",
+        "fileNames": [
+          {
+            "Key": "k31换热器结垢",
+            "Value": "k31HRQ1"
+          },
+          {
+            "Key": "k31换热器冷物流泵坏",
+            "Value": "k31HRQ2"
+          },
+          {
+            "Key": "k31换热器热物流泵坏",
+            "Value": "k31HRQ3"
+          },
+          {
+            "Key": "k31换热器装置冷物料中断事故",
+            "Value": "k31HRQ4"
+          },
+          {
+            "Key": "k31换热器装置停电事故",
+            "Value": "k31HRQ5"
+          }
+        ]
+      },
+      {
+        "display": "加热炉",
+        "fileNames": [
+          {
+            "Key": "k31加热炉鼓风机停",
+            "Value": "k31JRL1"
+          },
+          {
+            "Key": "k31加热炉燃料中断",
+            "Value": "k31JRL2"
+          },
+          {
+            "Key": "k31加热炉原料中断",
+            "Value": "k31JRL3"
+          }
+        ]
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": [
+          {
+            "Key": "k31分馏塔停燃料气事故",
+            "Value": "k31FLT1"
+          },
+          {
+            "Key": "k31分馏塔停原料事故",
+            "Value": "k31FLT2"
+          },
+          {
+            "Key": "k31分馏塔长时间停电",
+            "Value": "k31FLT3"
+          }
+        ]
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": [
+          {
+            "Key": "k31精馏塔回流中断",
+            "Value": "k31JLT1"
+          },
+          {
+            "Key": "k31精馏塔冷却水供应",
+            "Value": "k31JLT2"
+          },
+          {
+            "Key": "k31精馏塔停蒸汽",
+            "Value": "k31JLT3"
+          },
+          {
+            "Key": "k31精馏塔原料中断事故",
+            "Value": "k31JLT4"
+          },
+          {
+            "Key": "k31精馏塔长时间停电",
+            "Value": "k31JLT5"
+          }
+        ]
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": [
+          {
+            "Key": "k31离心压缩机冷却水中断",
+            "Value": "k31JLSYSJ1"
+          },
+          {
+            "Key": "k31离心压缩机凝液罐液位高",
+            "Value": "k31JLSYSJ2"
+          },
+          {
+            "Key": "k31离心压缩机润滑油压力低",
+            "Value": "k31JLSYSJ3"
+          },
+          {
+            "Key": "k31离心压缩机长时间停电",
+            "Value": "k31JLSYSJ4"
+          }
+        ]
+      },
+      {
+        "display": "填料塔",
+        "fileNames": [
+          {
+            "Key": "k31填料塔贫液进料阀阀卡",
+            "Value": "k31TLT1"
+          },
+          {
+            "Key": "k31填料塔原料中断",
+            "Value": "k31TLT2"
+          },
+          {
+            "Key": "k31填料塔长时间停电",
+            "Value": "k31TLT3"
+          }
+        ]
+      },
+      {
+        "display": "往复式压缩机",
+        "fileNames": [
+          {
+            "Key": "k31往复式压缩机润滑油冷却器结垢事故",
+            "Value": "k31WFSYSJ1"
+          },
+          {
+            "Key": "k31往复式压缩机润滑油压力下降事故",
+            "Value": "k31WFSYSJ2"
+          },
+          {
+            "Key": "k31往复式压缩机停电事故",
+            "Value": "k31WFSYSJ3"
+          },
+          {
+            "Key": "k31往复式压缩机停水事故",
+            "Value": "k31WFSYSJ4"
+          },
+          {
+            "Key": "k31往复式压缩机轴承温度高事故",
+            "Value": "k31WFSYSJ5"
+          }
+        ]
+      },
+      {
+        "display": "吸收解吸",
+        "fileNames": [
+          {
+            "Key": "k31吸收解吸解吸塔再沸器结垢严重事故",
+            "Value": "k31XSJX1"
+          },
+          {
+            "Key": "k31吸收解吸贫液进吸收塔泵坏",
+            "Value": "k31XSJX2"
+          },
+          {
+            "Key": "k31吸收解吸装置加热蒸汽中断事故",
+            "Value": "k31XSJX3"
+          },
+          {
+            "Key": "k31吸收解吸装置停电事故",
+            "Value": "k31XSJX4"
+          },
+          {
+            "Key": "k31吸收解吸装置停冷却水事故",
+            "Value": "k31XSJX5"
+          }
+        ]
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": [
+          {
+            "Key": "k41离心泵出口法兰泄漏有人中毒",
+            "Value": "k41LXB1"
+          },
+          {
+            "Key": "k41离心泵出口法兰泄漏着火应急预案",
+            "Value": "k41LXB2"
+          },
+          {
+            "Key": "k41离心泵机械密封泄漏着火应急预案",
+            "Value": "k41LXB3"
+          },
+          {
+            "Key": "k41离心泵出料流量控制阀前法兰泄漏着火",
+            "Value": "k41LXB4"
+          }
+        ]
+      },
+      {
+        "display": "换热器",
+        "fileNames": [
+          {
+            "Key": "k41换热器热物料出口法兰泄漏有人中毒",
+            "Value": "k41HRQ1"
+          },
+          {
+            "Key": "k41换热器热物料出口法兰泄漏着火应急预案",
+            "Value": "k41HRQ2"
+          },
+          {
+            "Key": "k41换热器冷物料泵出口法兰泄漏着火应急预案",
+            "Value": "k41HRQ3"
+          }
+        ]
+      },
+      {
+        "display": "加热炉",
+        "fileNames": [
+          {
+            "Key": "k41加热炉出口法兰泄漏着火",
+            "Value": "k41JRL1"
+          },
+          {
+            "Key": "k41加热炉炉管破裂",
+            "Value": "k41JRL2"
+          },
+          {
+            "Key": "k41加热炉燃料气分液罐安全阀法兰泄漏着火",
+            "Value": "k41JRL3"
+          },
+          {
+            "Key": "k41加热炉原料泵出口法兰泄漏着火",
+            "Value": "k41JRL4"
+          }
+        ]
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": [
+          {
+            "Key": "k41分馏塔底泵出口法兰泄漏着火",
+            "Value": "k41FLT1"
+          },
+          {
+            "Key": "k41分馏塔顶泵出口法兰泄漏伤人",
+            "Value": "k41FLT2"
+          }
+        ]
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": [
+          {
+            "Key": "k41精馏塔回流罐切水阀法兰泄漏着火应急处理",
+            "Value": "k41JLT1"
+          },
+          {
+            "Key": "k41精馏塔机械密封泄漏着火应急处理",
+            "Value": "k41JLT2"
+          },
+          {
+            "Key": "k41精馏塔塔釜出口法兰泄漏应急处理",
+            "Value": "k41JLT3"
+          }
+        ]
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": [
+          {
+            "Key": "k41离心压缩机压缩机动力蒸汽泄漏",
+            "Value": "k41LXSYSJ1"
+          },
+          {
+            "Key": "k41离心压缩机压缩机段间法兰泄漏着火",
+            "Value": "k41LXSYSJ2"
+          },
+          {
+            "Key": "k41离心压缩机出口法兰泄漏爆炸着火应急预案",
+            "Value": "k41LXSYSJ3"
+          }
+        ]
+      },
+      {
+        "display": "填料塔",
+        "fileNames": [
+          {
+            "Key": "k41填料塔富液泵机械密封泄漏事故应急预案",
+            "Value": "k41TLT1"
+          },
+          {
+            "Key": "k41填料塔原料气出口法兰泄漏中毒事故应急预案",
+            "Value": "k41TLT2"
+          },
+          {
+            "Key": "k41填料塔原料气入口法兰泄漏着火事故紧急预案",
+            "Value": "k41TLT3"
+          }
+        ]
+      },
+      {
+        "display": "往复式压缩机",
+        "fileNames": [
+          {
+            "Key": "k41往复式压缩机出口法兰泄漏有人中毒应急预案",
+            "Value": "k41WFSYSJ1"
+          },
+          {
+            "Key": "k41往复式压缩机出口法兰泄漏着火事故应急预案",
+            "Value": "k41WFSYSJ2"
+          },
+          {
+            "Key": "k41往复式压缩机压缩机出口压力控制阀后阀法兰泄漏中毒",
+            "Value": "k41WFSYSJ3"
+          }
+        ]
+      },
+      {
+        "display": "吸收解吸",
+        "fileNames": [
+          {
+            "Key": "k41吸收剂泄漏着火事故",
+            "Value": "k41XSJX1"
+          },
+          {
+            "Key": "k41吸收解吸原料进吸收塔法兰泄漏",
+            "Value": "k41XSJX2"
+          },
+          {
+            "Key": "k41吸收解吸原料进吸收塔法兰泄漏有人中毒昏倒",
+            "Value": "k41XSJX3"
+          }
+        ]
+      }
+    ],
+    "special": null,
+    "special3DNames": null,
+    "PortName": null,
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": [
+      {
+        "Name": "单人徒手心肺复苏操作(k11)",
+        "IsButton": false,
+        "IsText": true,
+        "km": "k11",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "灭火器的选择与使用(k12)",
+        "IsButton": false,
+        "IsText": true,
+        "km": "k12",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "创伤包扎(k13)",
+        "IsButton": false,
+        "IsText": true,
+        "km": "k13",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "正压式空气呼吸器的使用(k14)",
+        "IsButton": false,
+        "IsText": true,
+        "km": "k14",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      }
+    ],
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": true
+  },
+  {
+    "flow": "加氢工艺",
+    "alias": "加氢工艺作业",
+    "isShow": true,
+    "ClassName": "Hydrogenation",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "加热炉",
+        "fileNames": null
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "加热炉",
+        "fileNames": null
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "反应釜釜口泄漏",
+      "釜内温度异常升高",
+      "蒸汽管路泄漏"
+    ],
+    "special3DNames": [
+      "循环氢压缩系统",
+      "加氢反应系统"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "合成氨工艺",
+    "alias": "合成氨工艺作业",
+    "isShow": true,
+    "ClassName": "SyntheticAmmonia",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "往复式压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "吸收解吸",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "往复式压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "吸收解吸",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "触媒中毒",
+      "汽包现场断水",
+      "合成塔与冷却器接口法兰处泄漏"
+    ],
+    "special3DNames": [
+      "合成气压缩机",
+      "合成氨反应系统"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "聚合工艺",
+    "alias": "聚合工艺作业",
+    "isShow": true,
+    "ClassName": "Polypropylene",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "氯乙烯计量罐泄漏",
+      "聚合反应开始后聚合釜温度异常升高",
+      "聚合釜搅拌电机跳停"
+    ],
+    "special3DNames": [
+      "环管反应器",
+      "釜式反应系统"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "烷基化工艺",
+    "alias": "烷基化工艺作业",
+    "isShow": true,
+    "ClassName": "Alkylation",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "加热炉",
+        "fileNames": null
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "加热炉",
+        "fileNames": null
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "转料管与回流阀接口法兰处泄漏",
+      "蒸汽管路泄漏",
+      "因原料配比错误导致塔内超温超压报警"
+    ],
+    "special3DNames": [
+      "釜式反应系统",
+      "固定床反应器"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "氧化工艺",
+    "alias": "氧化工艺作业",
+    "isShow": true,
+    "ClassName": "Oxidation",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "氧化器下密封口泄漏应急",
+      "蒸汽管路泄漏",
+      "氧化器内温度异常升高"
+    ],
+    "special3DNames": [
+      "釜式反应系统",
+      "固定床反应器"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "过氧化工艺",
+    "alias": "过氧化工艺作业",
+    "isShow": true,
+    "ClassName": "Peroxidation",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "氢化塔泄漏",
+      "蒸汽管路泄漏",
+      "氧化塔泄漏"
+    ],
+    "special3DNames": [
+      "釜式反应系统",
+      "固定床反应器"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "硝化工艺",
+    "alias": "硝化工艺作业",
+    "isShow": true,
+    "ClassName": "Nitration",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "冷凝器E101与反应釜连接管道法兰因为腐蚀泄漏",
+      "因混酸配料比例错误导致反应釜发生飞温超温超压报警",
+      "反应釜搅拌跳停无法启动"
+    ],
+    "special3DNames": [
+      "釜式反应系统"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "氯碱电解工艺",
+    "alias": "氯碱电解工艺作业",
+    "isShow": true,
+    "ClassName": "Electrolyzation",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "加热炉",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "加热炉",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "精盐水泵P101跳停事故",
+      "氢气管道泄漏",
+      "精盐水钙镁离子含量超标"
+    ],
+    "special3DNames": [
+      "电解系统"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "氯化工艺",
+    "alias": "氯化工艺作业",
+    "isShow": true,
+    "ClassName": "Chlorination",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "吸收解吸",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "吸收解吸",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "热水泵P101与加压进水阀连接法兰处泄漏",
+      "混合气进料管与混合气进气阀HV111法兰处泄漏",
+      "投料配比错误导致的超压"
+    ],
+    "special3DNames": [
+      "釜式反应系统",
+      "固定床反应器"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "磺化工艺",
+    "alias": "磺化工艺作业",
+    "isShow": true,
+    "ClassName": "Snlfonation",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "磺化反应器腐蚀泄漏",
+      "冷却水进水阀门堵塞导致超温",
+      "空气进气阀堵塞导致磺化反应器飞温"
+    ],
+    "special3DNames": [
+      "釜式反应系统"
+    ],
+    "PortName": "COM3",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": true
+  },
+  {
+    "flow": "胺基化工艺",
+    "alias": "胺基化工艺作业",
+    "isShow": true,
+    "ClassName": "Amination",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "加热炉",
+        "fileNames": null
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "加热炉",
+        "fileNames": null
+      },
+      {
+        "display": "分馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "丙烯氨氧化反应器温度异常",
+      "加压热水泵跳停且无法重启",
+      "丙烯腈蒸汽泄漏"
+    ],
+    "special3DNames": [
+      "釜式反应系统",
+      "固定床反应器"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "裂解（裂化）工艺",
+    "alias": "裂解（裂化）工艺作业",
+    "isShow": true,
+    "ClassName": "Catalysis",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      },
+      {
+        "display": "填料塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      },
+      {
+        "display": "填料塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "裂化炉结焦严重",
+      "急冷塔腐蚀泄漏",
+      "裂化炉内水管破裂"
+    ],
+    "special3DNames": [
+      "裂解系统",
+      "催化反再系统"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "化工自动化控制仪表工艺",
+    "alias": "化工自动化控制仪表作业",
+    "isShow": true,
+    "ClassName": "MeterAutomation",
+    "k3common": [
+      {
+        "display": "流量控制",
+        "fileNames": null
+      },
+      {
+        "display": "温度控制",
+        "fileNames": null
+      },
+      {
+        "display": "低液位报警",
+        "fileNames": null
+      },
+      {
+        "display": "温度超高报警",
+        "fileNames": null
+      },
+      {
+        "display": "压力超高报警",
+        "fileNames": null
+      }
+    ],
+    "k4common": [],
+    "special": [],
+    "special3DNames": null,
+    "PortName": "COM3",
+    "Version": "V15",
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": [
+      {
+        "Name": "安全标识识别(k11)",
+        "IsButton": true,
+        "IsText": true,
+        "km": "k11",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "仪表常用工具仪器正确操作(k12)",
+        "IsButton": true,
+        "IsText": true,
+        "km": "k12",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "个人防护用品正确使用(k13)",
+        "IsButton": true,
+        "IsText": true,
+        "km": "k13",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "防爆电气设备判别(k14)",
+        "IsButton": true,
+        "IsText": true,
+        "km": "k14",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      }
+    ],
+    "k2": [
+      {
+        "Name": "带控制点工艺流程图符号识别(k21)",
+        "IsButton": true,
+        "IsText": true,
+        "km": "k21",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "智能安全栅参数设置(k22)",
+        "IsButton": true,
+        "IsText": false,
+        "km": "k22",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "仪表联锁的摘除与投用(k23)",
+        "IsButton": true,
+        "IsText": false,
+        "km": "k23",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "智能仪表正确校验(k24)",
+        "IsButton": true,
+        "IsText": false,
+        "km": "k24",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "调节阀的故障处理(k25)",
+        "IsButton": true,
+        "IsText": false,
+        "km": "k25",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "调节回路的参数设置和投用(k26)",
+        "IsButton": true,
+        "IsText": false,
+        "km": "k26",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      }
+    ],
+    "k3": [
+      {
+        "Name": "作业现场安全风险、职业危害识别(k31)",
+        "IsButton": true,
+        "IsText": true,
+        "km": "k31",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "防爆仪表危险场所隐患查找(k32)",
+        "IsButton": true,
+        "IsText": true,
+        "km": "k32",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "DCS控制系统报警信息识读与确认(k33)",
+        "IsButton": true,
+        "IsText": false,
+        "km": "k33",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "仪表控制系统防雷接地检查(k34)",
+        "IsButton": true,
+        "IsText": false,
+        "km": "k34",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      }
+    ],
+    "k4": [
+      {
+        "Name": "单人徒手心肺复苏操作(k41)",
+        "IsButton": false,
+        "IsText": true,
+        "km": "k41",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "灭火器的选择与使用(k42)",
+        "IsButton": false,
+        "IsText": true,
+        "km": "k42",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "正压式空气呼吸器的使用(k43)",
+        "IsButton": false,
+        "IsText": true,
+        "km": "k43",
+        "IsSelected": false,
+        "IsChoiceExam": false,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      },
+      {
+        "Name": "检测仪表线路故障及处理(k44)",
+        "IsButton": true,
+        "IsText": true,
+        "km": "k44",
+        "IsSelected": false,
+        "IsChoiceExam": true,
+        "IsUse3D": false,
+        "U3dFile": null,
+        "Score": 0.0,
+        "IsShowScore": false
+      }
+    ],
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "光气及光气化工艺",
+    "alias": "光气及光气化工艺作业",
+    "isShow": true,
+    "ClassName": "Phosgene",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "离心压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "光气化反应釜光气泄漏",
+      "缩聚反应釜出口泄漏",
+      "光气化反应釜冰盐水泄漏"
+    ],
+    "special3DNames": null,
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "氟化工艺",
+    "alias": "氟化工艺作业",
+    "isShow": true,
+    "ClassName": "Fluorination",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "往复式压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "往复式压缩机",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "由于催化剂配比错误导致的反应釜飞温",
+      "换热器与反应釜管道法兰泄漏",
+      "反应釜与转料管道法兰处气体泄漏"
+    ],
+    "special3DNames": [
+      "釜式反应系统",
+      "固定床反应器"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "重氮化工艺",
+    "alias": "重氮化工艺作业",
+    "isShow": true,
+    "ClassName": "Diazotization",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "滴加阀门失灵应急处置",
+      "有毒气体从反应釜放空管法兰处泄漏",
+      "苯胺进料管与反应釜接口处法兰泄漏"
+    ],
+    "special3DNames": [
+      "釜式反应系统"
+    ],
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "偶氮化工艺",
+    "alias": "偶氮化工艺作业",
+    "isShow": true,
+    "ClassName": "Azotization",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "冷凝器与反应釜接口法兰处盐酸气体泄漏",
+      "转料泵与后阀法兰处泄漏",
+      "反应釜因投料配比错误导致飞温报警"
+    ],
+    "special3DNames": null,
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  },
+  {
+    "flow": "煤制甲醇工艺",
+    "alias": "煤制甲醇工艺作业",
+    "isShow": true,
+    "ClassName": "CoalMethanol",
+    "k3common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "k4common": [
+      {
+        "display": "离心泵",
+        "fileNames": null
+      },
+      {
+        "display": "换热器",
+        "fileNames": null
+      },
+      {
+        "display": "精馏塔",
+        "fileNames": null
+      }
+    ],
+    "special": [
+      "冷凝器进水阀故障导致TIT102超温报警",
+      "气体压缩机故障停止",
+      "甲醇分离器与循环气阀门连接法兰处循环气泄漏"
+    ],
+    "special3DNames": null,
+    "PortName": "COM5",
+    "Version": null,
+    "LevelRate1": 1.0,
+    "LevelRate2": 1.0,
+    "gy": 0,
+    "k1": null,
+    "k2": null,
+    "k3": null,
+    "k4": null,
+    "IsShowInner": true,
+    "IsShowOuter": false
+  }
+]
